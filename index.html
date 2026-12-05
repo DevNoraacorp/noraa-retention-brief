@@ -74,10 +74,45 @@ details p{margin:0 0 14px}
 @media print{.nav{display:none}body{background:#fff}.hero,.final,.contact{-webkit-print-color-adjust:exact;print-color-adjust:exact}section.sheet{break-inside:avoid-page}details{break-inside:avoid}details>*{display:block}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-</head><body>
-<nav class="nav" aria-label="Sections"><div class="wrap"><b>NORAA</b><a href="#position">Position</a><a href="#pitch">Pitch</a><a href="#why">Why 80%</a><a href="#weak">Weaknesses</a><a href="#validate">Validation</a><a href="#fm">FM players</a><a href="#qa">Q&amp;A</a><a href="#never">Never say</a><button class="pr" type="button" onclick="window.print()">Print or save PDF</button></div></nav>
+<style>
+.co{font-family:var(--display);font-weight:700;letter-spacing:.14em;color:#fff;font-size:clamp(20px,3.6vw,34px);line-height:1.1;margin:0 0 4px}
+.co small{display:block;font-size:.42em;letter-spacing:.3em;color:var(--gold);margin-top:4px;font-weight:600}
+.cname{height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:10px 0 12px;max-width:520px}
+.exp{font-family:var(--display);font-size:clamp(22px,3.2vw,32px);letter-spacing:.04em;margin:0 0 10px}
+.exp b{color:var(--accent)}
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:14px 0}
+.vs>div{border-radius:10px;padding:16px;border:1px solid var(--line);background:var(--panel)}
+.vs h3{font-size:24px;margin-bottom:8px}
+.vs .a{border-top:6px solid #9aa0b4}.vs .b{border-top:6px solid var(--accent);background:var(--board);color:var(--boardink);border-color:var(--board)}
+.vs .b h3{color:var(--gold)}
+.vs ul{margin:0;padding-left:18px}.vs li{margin-bottom:5px}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0;font-size:14.5px}
+.flow span{border:1px solid #4a5678;border-radius:99px;padding:2px 10px}
+.flow i{font-style:normal;color:var(--gold)}
+.pil{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+.pl{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:8px;padding:10px 12px}
+.pl b{font-family:var(--display);font-size:21px;display:block}
+.pl span{font-size:14.5px;color:var(--mute)}
+.tech{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:12px 0}
+.tc{background:var(--board);color:var(--boardink);border-radius:8px;padding:12px 14px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center}
+.tc em{font-family:var(--display);font-style:normal;font-size:26px;color:var(--gold)}
+.tc span{font-size:15.5px}
+.nor{background:linear-gradient(135deg,#14213d,#22345f);color:var(--boardink);border-radius:12px;padding:20px;margin:14px 0;border:1px solid #3a4a73}
+.nor h3{font-size:30px;color:var(--gold);margin-bottom:6px}
+.nor ul{margin:8px 0 0;padding-left:18px}.nor li{margin-bottom:4px}
+.stat{display:inline-block;border:2px solid var(--gold);color:var(--gold);font-family:var(--display);letter-spacing:.08em;padding:2px 12px;border-radius:6px;font-size:17px;margin:4px 6px 4px 0}
+.calc{background:var(--panel);border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:10px;padding:16px;margin:12px 0}
+.calc h3{font-size:26px;margin-bottom:8px}
+.cl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-variant-numeric:tabular-nums;font-size:16.5px}
+.cl b{font-family:var(--display);font-size:22px;color:var(--accent)}
+.cl .tot{border-top:2px solid var(--ink);padding-top:8px}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Sections"><div class="wrap"><b>NORAA</b><a href="#about">About NORAA</a><a href="#position">Position</a><a href="#pitch">Pitch</a><a href="#why">Why 80%</a><a href="#weak">Weaknesses</a><a href="#validate">Validation</a><a href="#fm">FM players</a><a href="#qa">Q&amp;A</a><a href="#never">Never say</a><button class="pr" type="button" onclick="window.print()">Print or save PDF</button></div></nav>
 
 <header class="hero"><div class="wrap">
+<div class="co">NORAACORP MULTIMEDIA PRIVATE LIMITED<small>NORAA CORP &middot; KOLKATA, INDIA</small></div><div class="cname"></div>
 <div class="brand" id="live" aria-live="off">LIVE &middot; <span id="lt">--</span></div>
 <h1>We are targeting <em>80%</em>.<br>We are not claiming it.</h1>
 <p>NORAA is not another Battle Royale. It is a persistent multiplayer warfare ecosystem where players do not just take part in battles, they become part of an evolving war. This page is the script and Q&amp;A for explaining our 80% retention target to investors.</p>
@@ -85,8 +120,46 @@ details p{margin:0 0 14px}
 <div class="pills"><span class="pill">Game not yet launched</span><span class="pill">Nothing measured yet</span><span class="pill">Model source: 2026 NEW FM Sheet NORAA</span></div>
 </div></header>
 
+<section class="sheet" id="about"><div class="wrap">
+<div class="no">01</div><h2>About NORAA</h2>
+<div class="exp"><b>NORAA</b> &ndash; New Online Realistic Action Adventure</div>
+<p>NORAA is an ambitious multiplayer tactical warfare game developed under NORAACORP MULTIMEDIA PRIVATE LIMITED.</p>
+<div class="say">Not another Battle Royale. A war that keeps going.</div>
+<p>NORAA is not designed to be another Battle Royale game. It aims to build a <b>Persistent Multiplayer Warfare Ecosystem</b> where players do not just participate in battles; they become part of an evolving war.</p>
+<div class="vs">
+<div class="a"><h3>Conventional shooter</h3>
+<div class="flow"><span>Match starts</span><i>&rarr;</i><span>Players fight</span><i>&rarr;</i><span>Everything resets</span></div>
+<ul><li>Every match is a fresh start</li><li>Little carries over</li><li>Players can leave with nothing at stake</li></ul></div>
+<div class="b"><h3>NORAA&rsquo;s vision</h3>
+<div class="flow"><span>Battle</span><i>&rarr;</i><span>Result carries on</span><i>&rarr;</i><span>War evolves</span></div>
+<ul><li>A continuously evolving warfare environment</li><li>Factions, territories, military operations and player progression are interconnected</li><li>Players belong to something that continues</li></ul></div>
+</div>
+<div class="pil">
+<div class="pl"><b>Teamwork</b><span>Squads that plan and play together</span></div>
+<div class="pl"><b>Communication</b><span>Coordination decides outcomes</span></div>
+<div class="pl"><b>Military strategy</b><span>Operations, not just kills</span></div>
+<div class="pl"><b>Long-term participation</b><span>A war that continues after each session</span></div>
+</div>
+<h3 style="font-size:26px;margin:18px 0 4px">Technical foundation</h3>
+<div class="tech">
+<div class="tc"><em>01</em><span>Client-server architecture</span></div>
+<div class="tc"><em>02</em><span>Server-authoritative gameplay</span></div>
+<div class="tc"><em>03</em><span>Multiplayer replication</span></div>
+<div class="tc"><em>04</em><span>Matchmaking</span></div>
+<div class="tc"><em>05</em><span>Dedicated server infrastructure</span></div>
+<div class="tc"><em>06</em><span>Anti-cheat systems</span></div>
+<div class="tc"><em>07</em><span>Backend APIs and databases</span></div>
+</div>
+<div class="nor"><h3>Norium Economy</h3>
+<p style="color:#d6d9e3">The planned in-game digital economy, built around a currency called <b>Norium</b>.</p>
+<ul><li>In-game currency called Norium</li><li>XP and reward progression</li><li>Play-to-Earn vision</li><li>Digital economy</li><li>Potential reward-based engagement</li></ul>
+<p class="small" style="color:#aab2c9;margin:10px 0 0">The Norium economy is a design vision. Any real-money or reward feature would be subject to legal and regulatory review before launch.</p></div>
+<span class="stat">IN DEVELOPMENT</span><span class="stat">NOT YET LAUNCHED</span><span class="stat">FEATURES = DESIGN VISION</span>
+<p class="small mute" style="margin-top:8px">Everything on this page describes the planned design of the game. None of it is a released feature or a measured result.</p>
+</div></section>
+
 <section class="sheet" id="position"><div class="wrap">
-<div class="no">01</div><h2>The one-line position</h2>
+<div class="no">02</div><h2>The one-line position</h2>
 <div class="say">80% is a planning target for engaged players. It is not a result.</div>
 <div class="two">
 <div class="card t"><h3>We say</h3><ul>
@@ -104,25 +177,25 @@ details p{margin:0 0 14px}
 </div></section>
 
 <section class="sheet" id="pitch"><div class="wrap">
-<div class="no">02</div><h2>60-second pitch</h2>
+<div class="no">03</div><h2>60-second pitch</h2>
 <div class="quote">
 <p>&ldquo;NORAA is not another Battle Royale. It is a persistent multiplayer warfare ecosystem where players become part of an evolving war.</p>
-<p>In our financial model we use 80% monthly retention as a target for engaged players, the ones who belong to a faction or union and play in the ongoing war. Casual players are modelled at a floor of 16.2%, so the model&rsquo;s average is 48.1%.</p>
+<p>In our financial model we use 80% monthly retention as a target for engaged players, the ones who belong to a faction or union and play in the ongoing war. Our model uses a floor of 16.2%, so the midpoint of the model&rsquo;s range is 48.1%.</p>
 <p><b>We are targeting 80%, we are not claiming it.</b> It is not a measured result, because the game has not launched. During the 24 months of development we will test it in stages, and funding will follow the evidence, not the other way round.&rdquo;</p>
 </div>
 </div></section>
 
 <section class="sheet" id="why"><div class="wrap">
-<div class="no">03</div><h2>Why we chose 80%</h2>
+<div class="no">04</div><h2>Why we chose 80%</h2>
 <div class="why">
 <div class="wh"><div class="n">1</div><div><h3>Design</h3><p>Persistent war, factions and unions, rank and XP, and regular content give players history and a group inside the game.</p><div class="cv">This is our hypothesis, not a guarantee.</div></div></div>
-<div class="wh"><div class="n">2</div><div><h3>Only for engaged players</h3><p>80% applies to engaged players. Casual players sit at 16.2%. The 48.1% average assumes about half of active players are engaged.</p><div class="cv">That split is an assumption we will test.</div></div></div>
+<div class="wh"><div class="n">2</div><div><h3>Only for engaged players</h3><p>80% applies to engaged players. The model&rsquo;s floor is 16.2%. The 48.1% in the sheet is simply the midpoint of 80% and 16.225%.</p><div class="cv">The real mix of engaged and casual players is something we will measure.</div></div></div>
 <div class="wh"><div class="n">3</div><div><h3>Public evidence shows direction only</h3><p>Long-tenure players in established multiplayer games retain at high monthly rates, and players with friends return more. This supports a high ceiling for engaged players.</p><div class="cv">It does not prove NORAA will reach it.</div></div></div>
 </div>
 </div></section>
 
 <section class="sheet" id="weak"><div class="wrap">
-<div class="no">04</div><h2>Say the weaknesses first</h2>
+<div class="no">05</div><h2>Say the weaknesses first</h2>
 <div class="two">
 <div class="card"><h3>New installs</h3><p>Median mobile game retention on day 30 is under 1%. That is why we do not apply 80% to new installs, only to engaged players.</p></div>
 <div class="card"><h3>Growth rule</h3><p>The user-growth rule works only if average retention is above about 33% and each player brings 3 friends. Both are untested.</p></div>
@@ -131,7 +204,7 @@ details p{margin:0 0 14px}
 </div></section>
 
 <section class="sheet" id="validate"><div class="wrap">
-<div class="no">05</div><h2>How we will validate it</h2>
+<div class="no">06</div><h2>How we will validate it</h2>
 <div class="steps">
 <div class="st"><b>Pre-Alpha</b><span>Stability, core gameplay, crash rate</span></div>
 <div class="st"><b>Closed testing</b><span>D1, D7, D30 separately, sessions, drop-off</span></div>
@@ -146,8 +219,10 @@ details p{margin:0 0 14px}
 <tr><td>Global beta</td><td>Mobile vs PC, churn, experiments</td><td>Launch readiness</td></tr>
 <tr><td>Long-term operations</td><td>Monthly retention by segment</td><td>Ongoing review</td></tr>
 </tbody></table></div>
-<p class="small mute" style="margin-top:10px">Funding is tied to these gates. The pass lines (engaged retention 60% in closed testing, 70% in beta, about 32% of players engaged) are our proposals for management to confirm.</p>
-</div></section><style>
+<p class="small mute" style="margin-top:10px">Funding is tied to these gates. The pass lines (engaged-player retention of 60% in closed testing and 70% in beta) are our proposals for management to confirm.</p>
+</div></section>
+
+<style>
 td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
 .fmt{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:12px 0}
 .ft{background:var(--panel);border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:8px;padding:10px 12px}
@@ -156,8 +231,20 @@ td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
 details.all{margin-top:12px}
 </style>
 <section class="sheet" id="fm"><div class="wrap">
-<div class="no">06</div><h2>FM sheet: players and referrals</h2>
+<div class="no">07</div><h2>FM sheet: players and referrals</h2>
 <p>This is the user acquisition rule in our FM sheet (page 7). It starts with 600 seed players. Every active player is assumed to bring 3 referrals. The sheet counts the best case (80% of players stay) and the worst case (16.225% stay), and uses the midpoint.</p>
+<div class="calc"><h3>How the 48.1% comes out</h3>
+<p class="small mute" style="margin-bottom:8px">Source: FM sheet page 2 (retention limits) and page 7 (user acquisition).</p>
+<div class="cl">
+<span>Internal maximum retention (planning target)</span><b>80%</b>
+<span>Internal minimum retention (sheet shows 16%, calculated as 16.225%)</span><b>16.225%</b>
+<span>Add them</span><b>96.225%</b>
+<span class="tot">Divide by 2 (the midpoint)</span><b class="tot">48.1125% &asymp; 48.1%</b>
+<span>Each active player brings 3 referrals: 3 &times; 48.1125%</span><b>1.443375</b>
+</div>
+<p style="margin:12px 0 0"><b>Example, month 0:</b> 600 players &times; 3 = 1,800 referred &times; 48.1125% &asymp; <b>866</b> players next month. That is the same 866 in the table below.</p>
+<p class="small mute" style="margin:8px 0 0">The 48.1% is a calculated midpoint. The sheet does not state it as a measured retention rate, and it does not split players into engaged and casual groups.</p>
+</div>
 <div class="fmt">
 <div class="ft"><b>600</b><span>Seed players at month 0</span></div>
 <div class="ft"><b>3</b><span>Referrals per active player</span></div>
@@ -166,11 +253,26 @@ details.all{margin-top:12px}
 <div class="ft"><b>x1.443375</b><span>Next month players = players x 3 x (80% + 16.225%) / 2</span></div>
 </div>
 <div class="tw"><table><thead><tr><th>Month</th><th class="r">Players</th><th class="r">Referred (3 each)</th><th class="r">If 80% stay</th><th class="r">If 16.225% stay</th><th class="r">Next month players</th></tr></thead><tbody><tr><td>0</td><td class="r">600</td><td class="r">1,800</td><td class="r">1,440</td><td class="r">292</td><td class="r">866</td></tr><tr><td>6</td><td class="r">5,425</td><td class="r">16,276</td><td class="r">13,021</td><td class="r">2,641</td><td class="r">7,831</td></tr><tr><td>12</td><td class="r">49,057</td><td class="r">1,47,171</td><td class="r">1,17,737</td><td class="r">23,879</td><td class="r">70,808</td></tr><tr><td>18</td><td class="r">4,43,585</td><td class="r">13,30,754</td><td class="r">10,64,603</td><td class="r">2,15,915</td><td class="r">6,40,259</td></tr><tr><td>24</td><td class="r">40,10,990</td><td class="r">1,20,32,969</td><td class="r">96,26,375</td><td class="r">19,52,349</td><td class="r">57,89,362</td></tr><tr><td>30</td><td class="r">3,62,68,251</td><td class="r">10,88,04,754</td><td class="r">8,70,43,803</td><td class="r">1,76,53,571</td><td class="r">5,23,48,687</td></tr><tr><td>36</td><td class="r">32,79,45,509</td><td class="r">98,38,36,527</td><td class="r">78,70,69,222</td><td class="r">15,96,27,477</td><td class="r">47,33,48,349</td></tr></tbody></table></div>
-<p class="small mute" style="margin-top:10px">Selected months. The sheet continues to month 36 (plan complete).</p><details class="all"><summary>All months from the FM sheet (0 to 36)</summary><div class="tw"><table><thead><tr><th>Month</th><th class="r">Players</th><th class="r">Referred (3 each)</th><th class="r">If 80% stay</th><th class="r">If 16.225% stay</th><th class="r">Next month players</th></tr></thead><tbody><tr><td>0</td><td class="r">600</td><td class="r">1,800</td><td class="r">1,440</td><td class="r">292</td><td class="r">866</td></tr><tr><td>1</td><td class="r">866</td><td class="r">2,598</td><td class="r">2,078</td><td class="r">422</td><td class="r">1,250</td></tr><tr><td>2</td><td class="r">1,250</td><td class="r">3,750</td><td class="r">3,000</td><td class="r">608</td><td class="r">1,804</td></tr><tr><td>3</td><td class="r">1,804</td><td class="r">5,413</td><td class="r">4,330</td><td class="r">878</td><td class="r">2,604</td></tr><tr><td>4</td><td class="r">2,604</td><td class="r">7,812</td><td class="r">6,250</td><td class="r">1,268</td><td class="r">3,759</td></tr><tr><td>5</td><td class="r">3,759</td><td class="r">11,276</td><td class="r">9,021</td><td class="r">1,830</td><td class="r">5,425</td></tr><tr><td>6</td><td class="r">5,425</td><td class="r">16,276</td><td class="r">13,021</td><td class="r">2,641</td><td class="r">7,831</td></tr><tr><td>7</td><td class="r">7,831</td><td class="r">23,492</td><td class="r">18,794</td><td class="r">3,812</td><td class="r">11,303</td></tr><tr><td>8</td><td class="r">11,303</td><td class="r">33,908</td><td class="r">27,127</td><td class="r">5,502</td><td class="r">16,314</td></tr><tr><td>9</td><td class="r">16,314</td><td class="r">48,942</td><td class="r">39,154</td><td class="r">7,941</td><td class="r">23,547</td></tr><tr><td>10</td><td class="r">23,547</td><td class="r">70,642</td><td class="r">56,514</td><td class="r">11,462</td><td class="r">33,988</td></tr><tr><td>11</td><td class="r">33,988</td><td class="r">1,01,963</td><td class="r">81,571</td><td class="r">16,544</td><td class="r">49,057</td></tr><tr><td>12</td><td class="r">49,057</td><td class="r">1,47,171</td><td class="r">1,17,737</td><td class="r">23,879</td><td class="r">70,808</td></tr><tr><td>13</td><td class="r">70,808</td><td class="r">2,12,423</td><td class="r">1,69,939</td><td class="r">34,466</td><td class="r">1,02,202</td></tr><tr><td>14</td><td class="r">1,02,202</td><td class="r">3,06,606</td><td class="r">2,45,285</td><td class="r">49,747</td><td class="r">1,47,516</td></tr><tr><td>15</td><td class="r">1,47,516</td><td class="r">4,42,548</td><td class="r">3,54,038</td><td class="r">71,803</td><td class="r">2,12,921</td></tr><tr><td>16</td><td class="r">2,12,921</td><td class="r">6,38,762</td><td class="r">5,11,010</td><td class="r">1,03,639</td><td class="r">3,07,325</td></tr><tr><td>17</td><td class="r">3,07,325</td><td class="r">9,21,974</td><td class="r">7,37,579</td><td class="r">1,49,590</td><td class="r">4,43,585</td></tr><tr><td>18</td><td class="r">4,43,585</td><td class="r">13,30,754</td><td class="r">10,64,603</td><td class="r">2,15,915</td><td class="r">6,40,259</td></tr><tr><td>19</td><td class="r">6,40,259</td><td class="r">19,20,777</td><td class="r">15,36,621</td><td class="r">3,11,646</td><td class="r">9,24,134</td></tr><tr><td>20</td><td class="r">9,24,134</td><td class="r">27,72,401</td><td class="r">22,17,921</td><td class="r">4,49,822</td><td class="r">13,33,872</td></tr><tr><td>21</td><td class="r">13,33,872</td><td class="r">40,01,615</td><td class="r">32,01,292</td><td class="r">6,49,262</td><td class="r">19,25,277</td></tr><tr><td>22</td><td class="r">19,25,277</td><td class="r">57,75,830</td><td class="r">46,20,664</td><td class="r">9,37,128</td><td class="r">27,78,896</td></tr><tr><td>23</td><td class="r">27,78,896</td><td class="r">83,36,689</td><td class="r">66,69,351</td><td class="r">13,52,628</td><td class="r">40,10,990</td></tr><tr><td>24</td><td class="r">40,10,990</td><td class="r">1,20,32,969</td><td class="r">96,26,375</td><td class="r">19,52,349</td><td class="r">57,89,362</td></tr><tr><td>25</td><td class="r">57,89,362</td><td class="r">1,73,68,087</td><td class="r">1,38,94,469</td><td class="r">28,17,972</td><td class="r">83,56,221</td></tr><tr><td>26</td><td class="r">83,56,221</td><td class="r">2,50,68,662</td><td class="r">2,00,54,930</td><td class="r">40,67,390</td><td class="r">1,20,61,160</td></tr><tr><td>27</td><td class="r">1,20,61,160</td><td class="r">3,61,83,480</td><td class="r">2,89,46,784</td><td class="r">58,70,770</td><td class="r">1,74,08,777</td></tr><tr><td>28</td><td class="r">1,74,08,777</td><td class="r">5,22,26,330</td><td class="r">4,17,81,064</td><td class="r">84,73,722</td><td class="r">2,51,27,393</td></tr><tr><td>29</td><td class="r">2,51,27,393</td><td class="r">7,53,82,180</td><td class="r">6,03,05,744</td><td class="r">1,22,30,759</td><td class="r">3,62,68,251</td></tr><tr><td>30</td><td class="r">3,62,68,251</td><td class="r">10,88,04,754</td><td class="r">8,70,43,803</td><td class="r">1,76,53,571</td><td class="r">5,23,48,687</td></tr><tr><td>31</td><td class="r">5,23,48,687</td><td class="r">15,70,46,061</td><td class="r">12,56,36,849</td><td class="r">2,54,80,723</td><td class="r">7,55,58,786</td></tr><tr><td>32</td><td class="r">7,55,58,786</td><td class="r">22,66,76,359</td><td class="r">18,13,41,087</td><td class="r">3,67,78,239</td><td class="r">10,90,59,663</td></tr><tr><td>33</td><td class="r">10,90,59,663</td><td class="r">32,71,78,989</td><td class="r">26,17,43,191</td><td class="r">5,30,84,791</td><td class="r">15,74,13,991</td></tr><tr><td>34</td><td class="r">15,74,13,991</td><td class="r">47,22,41,973</td><td class="r">37,77,93,579</td><td class="r">7,66,21,260</td><td class="r">22,72,07,419</td></tr><tr><td>35</td><td class="r">22,72,07,419</td><td class="r">68,16,22,258</td><td class="r">54,52,97,807</td><td class="r">11,05,93,211</td><td class="r">32,79,45,509</td></tr><tr><td>36</td><td class="r">32,79,45,509</td><td class="r">98,38,36,527</td><td class="r">78,70,69,222</td><td class="r">15,96,27,477</td><td class="r">47,33,48,349</td></tr></tbody></table></div></details>
+<p class="small mute" style="margin-top:10px">Selected months. The sheet continues to month 36 (plan complete).</p>
+<details class="all"><summary>All months from the FM sheet (0 to 36)</summary><div class="tw"><table><thead><tr><th>Month</th><th class="r">Players</th><th class="r">Referred (3 each)</th><th class="r">If 80% stay</th><th class="r">If 16.225% stay</th><th class="r">Next month players</th></tr></thead><tbody><tr><td>0</td><td class="r">600</td><td class="r">1,800</td><td class="r">1,440</td><td class="r">292</td><td class="r">866</td></tr><tr><td>1</td><td class="r">866</td><td 
+class="r">2,598</td><td class="r">2,078</td><td class="r">422</td><td class="r">1,250</td></tr><tr><td>2</td><td class="r">1,250</td><td class="r">3,750</td><td class="r">3,000</td><td class="r">608</td><td class="r">1,804</td></tr><tr><td>3</td><td class="r">1,804</td><td class="r">5,413</td><td class="r">4,330</td><td class="r">878</td><td class="r">2,604</td></tr><tr><td>4</td><td class="r">2,604</td><td class="r">7,812</td><td class="r">6,250</td><td class="r">1,268</td><td 
+class="r">3,759</td></tr><tr><td>5</td><td class="r">3,759</td><td class="r">11,276</td><td class="r">9,021</td><td class="r">1,830</td><td class="r">5,425</td></tr><tr><td>6</td><td class="r">5,425</td><td class="r">16,276</td><td class="r">13,021</td><td class="r">2,641</td><td class="r">7,831</td></tr><tr><td>7</td><td class="r">7,831</td><td class="r">23,492</td><td class="r">18,794</td><td class="r">3,812</td><td class="r">11,303</td></tr><tr><td>8</td><td class="r">11,303</td><td 
+class="r">33,908</td><td class="r">27,127</td><td class="r">5,502</td><td class="r">16,314</td></tr><tr><td>9</td><td class="r">16,314</td><td class="r">48,942</td><td class="r">39,154</td><td class="r">7,941</td><td class="r">23,547</td></tr><tr><td>10</td><td class="r">23,547</td><td class="r">70,642</td><td class="r">56,514</td><td class="r">11,462</td><td class="r">33,988</td></tr><tr><td>11</td><td class="r">33,988</td><td class="r">1,01,963</td><td class="r">81,571</td><td 
+class="r">16,544</td><td class="r">49,057</td></tr><tr><td>12</td><td class="r">49,057</td><td class="r">1,47,171</td><td class="r">1,17,737</td><td class="r">23,879</td><td class="r">70,808</td></tr><tr><td>13</td><td class="r">70,808</td><td class="r">2,12,423</td><td class="r">1,69,939</td><td class="r">34,466</td><td class="r">1,02,202</td></tr><tr><td>14</td><td class="r">1,02,202</td><td class="r">3,06,606</td><td class="r">2,45,285</td><td class="r">49,747</td><td 
+class="r">1,47,516</td></tr><tr><td>15</td><td class="r">1,47,516</td><td class="r">4,42,548</td><td class="r">3,54,038</td><td class="r">71,803</td><td class="r">2,12,921</td></tr><tr><td>16</td><td class="r">2,12,921</td><td class="r">6,38,762</td><td class="r">5,11,010</td><td class="r">1,03,639</td><td class="r">3,07,325</td></tr><tr><td>17</td><td class="r">3,07,325</td><td class="r">9,21,974</td><td class="r">7,37,579</td><td class="r">1,49,590</td><td 
+class="r">4,43,585</td></tr><tr><td>18</td><td class="r">4,43,585</td><td class="r">13,30,754</td><td class="r">10,64,603</td><td class="r">2,15,915</td><td class="r">6,40,259</td></tr><tr><td>19</td><td class="r">6,40,259</td><td class="r">19,20,777</td><td class="r">15,36,621</td><td class="r">3,11,646</td><td class="r">9,24,134</td></tr><tr><td>20</td><td class="r">9,24,134</td><td class="r">27,72,401</td><td class="r">22,17,921</td><td class="r">4,49,822</td><td 
+class="r">13,33,872</td></tr><tr><td>21</td><td class="r">13,33,872</td><td class="r">40,01,615</td><td class="r">32,01,292</td><td class="r">6,49,262</td><td class="r">19,25,277</td></tr><tr><td>22</td><td class="r">19,25,277</td><td class="r">57,75,830</td><td class="r">46,20,664</td><td class="r">9,37,128</td><td class="r">27,78,896</td></tr><tr><td>23</td><td class="r">27,78,896</td><td class="r">83,36,689</td><td class="r">66,69,351</td><td class="r">13,52,628</td><td 
+class="r">40,10,990</td></tr><tr><td>24</td><td class="r">40,10,990</td><td class="r">1,20,32,969</td><td class="r">96,26,375</td><td class="r">19,52,349</td><td class="r">57,89,362</td></tr><tr><td>25</td><td class="r">57,89,362</td><td class="r">1,73,68,087</td><td class="r">1,38,94,469</td><td class="r">28,17,972</td><td class="r">83,56,221</td></tr><tr><td>26</td><td class="r">83,56,221</td><td class="r">2,50,68,662</td><td class="r">2,00,54,930</td><td class="r">40,67,390</td><td 
+class="r">1,20,61,160</td></tr><tr><td>27</td><td class="r">1,20,61,160</td><td class="r">3,61,83,480</td><td class="r">2,89,46,784</td><td class="r">58,70,770</td><td class="r">1,74,08,777</td></tr><tr><td>28</td><td class="r">1,74,08,777</td><td class="r">5,22,26,330</td><td class="r">4,17,81,064</td><td class="r">84,73,722</td><td class="r">2,51,27,393</td></tr><tr><td>29</td><td class="r">2,51,27,393</td><td class="r">7,53,82,180</td><td class="r">6,03,05,744</td><td 
+class="r">1,22,30,759</td><td class="r">3,62,68,251</td></tr><tr><td>30</td><td class="r">3,62,68,251</td><td class="r">10,88,04,754</td><td class="r">8,70,43,803</td><td class="r">1,76,53,571</td><td class="r">5,23,48,687</td></tr><tr><td>31</td><td class="r">5,23,48,687</td><td class="r">15,70,46,061</td><td class="r">12,56,36,849</td><td class="r">2,54,80,723</td><td class="r">7,55,58,786</td></tr><tr><td>32</td><td class="r">7,55,58,786</td><td class="r">22,66,76,359</td><td 
+class="r">18,13,41,087</td><td class="r">3,67,78,239</td><td class="r">10,90,59,663</td></tr><tr><td>33</td><td class="r">10,90,59,663</td><td class="r">32,71,78,989</td><td class="r">26,17,43,191</td><td class="r">5,30,84,791</td><td class="r">15,74,13,991</td></tr><tr><td>34</td><td class="r">15,74,13,991</td><td class="r">47,22,41,973</td><td class="r">37,77,93,579</td><td class="r">7,66,21,260</td><td class="r">22,72,07,419</td></tr><tr><td>35</td><td class="r">22,72,07,419</td><td 
+class="r">68,16,22,258</td><td class="r">54,52,97,807</td><td class="r">11,05,93,211</td><td class="r">32,79,45,509</td></tr><tr><td>36</td><td class="r">32,79,45,509</td><td class="r">98,38,36,527</td><td class="r">78,70,69,222</td><td class="r">15,96,27,477</td><td class="r">47,33,48,349</td></tr></tbody></table></div></details>
 <div class="cv" style="margin-top:12px">These are planning outputs of the sheet&rsquo;s own rule, not forecasts. The 80% is a target, not a measured result. At the sheet&rsquo;s market data retention (20% and 12.45%) the same rule makes players shrink. We do not use the month 36 total of 32,79,45,509 players as a prediction.</div>
-</div></section><section class="sheet" id="qa"><div class="wrap">
-<div class="no">07</div><h2>Investor Q&amp;A</h2>
-<details><summary>Why 80% and not 30%?</summary><p>Because 80% is the ceiling for engaged players only. The overall average in the model is 48.1%. Users stop growing below about 33% average retention at 3 referrals, so we show lower values as well.</p></details>
+</div></section>
+
+<section class="sheet" id="qa"><div class="wrap">
+<div class="no">08</div><h2>Investor Q&amp;A</h2>
+<details><summary>Why 80% and not 30%?</summary><p>Because 80% is the ceiling for engaged players only. The sheet uses the midpoint of its 80% maximum and 16.225% minimum, which is 48.1%. Users stop growing below about 33% average retention at 3 referrals, so we show lower values as well.</p></details>
 <details><summary>What is your proof?</summary><p>There is none yet. The game has not launched, so it is a target. What we have is a design rationale, public benchmarks that show direction, and a staged test plan.</p></details>
 <details><summary>What if you miss it?</summary><p>We rerun the model with measured numbers, and funding is released by milestone, so exposure stays limited.</p></details>
 <details><summary>Isn&rsquo;t 80% far above industry numbers?</summary><p>Yes, if you compare it with day 30 retention of new installs, which is under 1% for the median mobile game. That is a different metric. Our 80% is monthly retention of established, engaged players. We never use the two interchangeably.</p></details>
@@ -180,7 +282,7 @@ details.all{margin-top:12px}
 </div></section>
 
 <section class="sheet" id="never"><div class="wrap">
-<div class="no">08</div><h2>Never say</h2>
+<div class="no">09</div><h2>Never say</h2>
 <ul class="never">
 <li>&ldquo;Our retention is 80%&rdquo; or &ldquo;80% is guaranteed&rdquo;.</li>
 <li>&ldquo;Games commonly reach 80% retention&rdquo;.</li>
@@ -203,3 +305,5 @@ details.all{margin-top:12px}
 </script>
 </body>
 </html>
+
+
