@@ -7,7 +7,7 @@
 <meta name="description" content="NORAA targets 80% monthly retention for engaged players. It is a planning target, not a claim. Pitch script, validation plan and investor Q&A.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=Black+Ops+One&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f3f1ea;--panel:#fff;--ink:#14213d;--mute:#59607a;--line:#d9d5c8;--accent:#e4572e;--gold:#f2b632;--good:#1f8a4c;--warn:#a9690c;--bad:#c0392b;--soft:#fbeee9;--board:#14213d;--boardink:#f6f4ef;--display:"Barlow Condensed","Arial Narrow",sans-serif;--body:"Source Sans 3","Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}
@@ -71,10 +71,10 @@ details p{margin:0 0 14px}
 .contact{background:var(--board);color:var(--boardink);padding:30px 0;margin-top:30px;font-size:15px}
 .contact a{color:var(--gold)}
 @media(max-width:640px){.wh{grid-template-columns:1fr}.say{max-width:none}}
-@media print{.nav{display:none}body{background:#fff}.hero,.final,.contact{-webkit-print-color-adjust:exact;print-color-adjust:exact}section.sheet{break-inside:avoid-page}details{break-inside:avoid}details>*{display:block}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.nav{display:none}body{background:#fff}.hero,.final,.contact{-webkit-print-color-adjust:exact;print-color-adjust:exact}section.sheet{break-inside:avoid-page}details{break-inside:avoid}details>*{display:block}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
 </style>
-<style>
+<style> 
 .co{font-family:var(--display);font-weight:700;letter-spacing:.14em;color:#fff;font-size:clamp(20px,3.6vw,34px);line-height:1.1;margin:0 0 4px}
 .co small{display:block;font-size:.42em;letter-spacing:.3em;color:var(--gold);margin-top:4px;font-weight:600}
 .cname{height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:10px 0 12px;max-width:520px}
@@ -107,25 +107,142 @@ details p{margin:0 0 14px}
 .cl b{font-family:var(--display);font-size:22px;color:var(--accent)}
 .cl .tot{border-top:2px solid var(--ink);padding-top:8px}
 </style>
+<style>
+/* ===== NORAA tactical skin ===== */
+:root{--amber:#ffb02e;--red:#ff4d2e;--olive:#6b7d3a;--bk:#0a0c09;--bk2:#12150f;--steel:#8d9580;--bone:#ecede1;--st:"Black Ops One","Barlow Condensed",Impact,sans-serif;--hud:"Rajdhani","Barlow Condensed",sans-serif}
+.nav{background:#0a0c09;border-bottom:1px solid #2a3022}
+.nav a{color:#cfd3c2;font-family:var(--hud);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:14.5px}
+.nav a:hover,.nav a.on{background:rgba(255,176,46,.14);color:var(--amber)}
+.nav b{color:var(--amber);font-family:var(--st);letter-spacing:.2em}
+.nav .pr{background:var(--amber);color:#0a0c09;font-family:var(--hud);font-weight:700;letter-spacing:.08em}
+.haz{height:12px;background:repeating-linear-gradient(-45deg,#ffb02e 0 14px,#0a0c09 14px 28px)}
+.hero{position:relative;overflow:hidden;border:0;padding:46px 0 40px;color:var(--bone);background:
+ radial-gradient(800px 420px at 80% 30%,rgba(255,176,46,.14),transparent 62%),
+ radial-gradient(600px 400px at 0% 100%,rgba(255,77,46,.14),transparent 60%),
+ linear-gradient(180deg,#0a0c09,#141810)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 4px);pointer-events:none;z-index:3;mix-blend-mode:overlay}
+.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,176,46,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,176,46,.06) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70%);mask-image:linear-gradient(90deg,transparent,#000 70%)}
+.hero .wrap{position:relative;z-index:4}
+.co{font-family:var(--st);font-weight:400;letter-spacing:.1em;color:var(--bone);font-size:clamp(17px,3.1vw,32px);text-shadow:0 0 22px rgba(255,176,46,.35)}
+.co small{font-family:var(--hud);font-weight:600;color:var(--amber);letter-spacing:.36em;font-size:.4em}
+.cname{background:linear-gradient(90deg,var(--amber),transparent)!important;height:2px!important;max-width:620px}
+.brand{font-family:var(--hud);font-weight:600;font-size:15px;letter-spacing:.16em;color:var(--amber)}
+#live:before{background:var(--red)}
+.hero h1{font-family:var(--st);font-weight:400;text-transform:uppercase;letter-spacing:.015em;font-size:clamp(40px,8vw,92px);line-height:1;margin:16px 0 18px}
+.hero h1 em{color:var(--amber);font-style:normal;text-shadow:0 0 28px rgba(255,176,46,.55)}
+.hero h1 .ln2{display:block;color:var(--bone)}
+.hero h1 .ln2 u{text-decoration:none;color:#0a0c09;background:var(--red);padding:0 .12em;box-shadow:6px 6px 0 rgba(0,0,0,.4)}
+.hero p{color:#c4c8b6;font-size:19px;max-width:58ch}
+.stamp{font-family:var(--st);font-size:17px;letter-spacing:.12em;border:3px solid var(--red);color:var(--red);background:rgba(255,77,46,.08);transform:rotate(-2.5deg);padding:6px 16px;margin-top:12px;border-radius:4px;box-shadow:0 0 0 2px rgba(255,77,46,.25)}
+.pill{background:rgba(255,176,46,.07);border:1px solid rgba(255,176,46,.35);color:#e6d9b4;font-family:var(--hud);font-weight:600;letter-spacing:.05em}
+.hud{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:20px 0 4px;max-width:760px}
+.hb{position:relative;background:rgba(10,12,9,.7);padding:10px 12px;border:1px solid rgba(255,176,46,.25)}
+.hb:before,.hb:after{content:"";position:absolute;width:10px;height:10px;border:2px solid var(--amber)}
+.hb:before{top:-2px;left:-2px;border-right:0;border-bottom:0}.hb:after{bottom:-2px;right:-2px;border-left:0;border-top:0}
+.hb span{display:block;font-family:var(--hud);font-size:12px;letter-spacing:.22em;color:var(--steel)}
+.hb b{font-family:var(--st);font-weight:400;font-size:16px;color:var(--bone);white-space:nowrap}
+.hb b.a{color:var(--amber)}.hb b.r{color:var(--red)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{font-family:var(--hud);font-weight:700;font-size:15px;letter-spacing:.16em;text-decoration:none;padding:13px 24px;display:inline-block;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+.btn.p{background:var(--amber);color:#0a0c09}
+.btn.s{background:transparent;color:var(--amber);box-shadow:inset 0 0 0 2px var(--amber)}
+.btn:hover{filter:brightness(1.15)}
+.scope{position:absolute;right:-70px;top:50%;width:560px;height:560px;margin-top:-280px;z-index:2;opacity:.8;pointer-events:none}
+.ring1{transform-origin:300px 300px;animation:sp 40s linear infinite}.ring2{transform-origin:300px 300px;animation:sp 24s linear infinite reverse}
+@keyframes sp{to{transform:rotate(360deg)}}
+.pulse{animation:pl 2s ease-in-out infinite;transform-origin:300px 300px}
+@keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
+.ticker{background:#050604;border-top:1px solid #2a3022;border-bottom:1px solid #2a3022;overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-block;padding:9px 0;font-family:var(--hud);font-weight:600;font-size:14px;letter-spacing:.2em;color:#aab096;animation:tk 32s linear infinite}
+.ticker b{color:var(--red);margin:0 20px}
+@keyframes tk{to{transform:translateX(-50%)}}
+/* ABOUT */
+#about{position:relative;background:radial-gradient(900px 420px at 100% 0,rgba(255,176,46,.1),transparent 60%),var(--bk);color:var(--bone);border:0;overflow:hidden}
+#about:before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 15% 80%,transparent 0 38px,rgba(107,125,58,.12) 38px 39px);pointer-events:none}
+#about .wrap{position:relative;z-index:1}
+#about .no{font-family:var(--hud);font-weight:700;color:var(--amber);letter-spacing:.34em;font-size:15px}
+#about h2{font-family:var(--st);font-weight:400;font-size:clamp(34px,5.4vw,62px);text-transform:uppercase;color:var(--bone)}
+#about p{color:#c4c8b6}
+.abt{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+#about .exp{font-family:var(--hud);font-weight:700;font-size:clamp(16px,2.4vw,24px);letter-spacing:.1em;color:var(--bone);display:inline-block;border-left:6px solid var(--amber);padding:8px 14px;background:rgba(255,176,46,.08)}
+#about .exp b{color:var(--amber)}
+#about .say{font-family:var(--st);font-weight:400;border-left:0;padding:0;font-size:clamp(26px,4.2vw,48px);text-transform:uppercase;color:var(--bone);line-height:1.08;max-width:18ch;margin:14px 0}
+#about .say:after{content:"";display:block;width:90px;height:6px;background:var(--red);margin-top:12px}
+.loop{width:100%;height:auto}
+.dash{transform-origin:220px 200px;animation:sp 60s linear infinite}
+#about .vs>div{background:rgba(255,255,255,.035);border:1px solid #2f3727;color:#c4c8b6;border-radius:0}
+#about .vs .a{border-top:5px solid #596050}
+#about .vs .b{background:linear-gradient(160deg,rgba(255,176,46,.14),rgba(255,77,46,.08));border:1px solid var(--amber);box-shadow:0 0 30px rgba(255,176,46,.12)}
+#about .vs h3{font-family:var(--st);font-weight:400;font-size:20px;letter-spacing:.06em;text-transform:uppercase;color:var(--bone)}
+#about .vs .b h3{color:var(--amber)}
+#about .flow span{border-color:#4a5240;border-radius:3px}#about .vs .b .flow span{border-color:var(--amber);color:#ffe3ae}
+#about .flow i{color:var(--red)}
+#about .pl{background:rgba(255,255,255,.035);border:1px solid #2f3727;border-left:5px solid var(--red);border-radius:0;color:var(--bone)}
+#about .pl b{font-family:var(--hud);font-weight:700;font-size:19px;letter-spacing:.1em;text-transform:uppercase}
+#about .pl span{color:#a2a893}
+#about h3.sub{font-family:var(--hud);font-weight:700;font-size:16px;letter-spacing:.3em;text-transform:uppercase;color:var(--amber);margin:28px 0 6px}
+#about .tc{background:rgba(255,255,255,.035);border:1px solid #2f3727;border-radius:0;position:relative;transition:.18s}
+#about .tc:hover{border-color:var(--amber);transform:translateY(-3px);box-shadow:0 6px 0 rgba(255,176,46,.25)}
+#about .tc em{font-family:var(--st);font-size:15px;color:#0a0c09;background:var(--amber);border-radius:0;text-align:center;padding:5px 0}
+#about .tc span{font-family:var(--hud);font-weight:600;font-size:17px;letter-spacing:.03em}
+#about .tc span i{display:block;font-style:normal;font-size:11px;letter-spacing:.2em;color:var(--steel);font-weight:600}
+.xp{background:rgba(255,255,255,.035);border:1px solid #2f3727;padding:14px 16px;margin:16px 0}
+.xp .row{display:flex;justify-content:space-between;font-family:var(--hud);font-weight:700;letter-spacing:.16em;font-size:13px;color:var(--steel);margin-bottom:8px}
+.xp .bar{height:16px;background:#1b2016;border:1px solid #3a4230;position:relative;overflow:hidden}
+.xp .bar i{position:absolute;inset:0 auto 0 0;width:64%;background:repeating-linear-gradient(-45deg,var(--amber) 0 10px,#d98c0f 10px 20px);animation:xpg 3s ease-out}
+@keyframes xpg{from{width:0}}
+.xp .st3{display:flex;justify-content:space-between;margin-top:10px;font-family:var(--hud);font-weight:700;letter-spacing:.14em;color:var(--bone);font-size:14px}.xp .st3{display:flex;justify-content:space-between;margin-top:10px;font-family:var(--hud);font-weight:700;letter-spacing:.14em;color:var(--bone);font-size:14px}
+.xp .st3 span:after{content:" \25B8";color:var(--red)}.xp .st3 span:last-child:after{content:""}
+#about .nor{background:linear-gradient(135deg,rgba(255,176,46,.18),rgba(255,77,46,.1));border:1px solid var(--amber);border-radius:0;display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:center;box-shadow:0 0 34px rgba(255,176,46,.12)}
+#about .nor h3{font-family:var(--st);font-weight:400;font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:var(--amber)}
+.coin{width:100px;height:100px}
+.mapbox{background:#060805;border:1px solid #2f3727;padding:10px;margin:18px 0;position:relative}
+.mapbox svg{width:100%;height:auto;display:block}
+.mapbox .cap{font-family:var(--hud);font-weight:600;font-size:12px;letter-spacing:.2em;color:#80886f;margin:6px 4px 0}
+.nd{animation:pl 3s infinite}.nd:nth-child(2n){animation-delay:1s}
+#about .stat{font-family:var(--st);font-size:13px;letter-spacing:.1em;border:2px solid var(--red);color:var(--red);background:rgba(255,77,46,.08);border-radius:3px}
+#about .mute{color:#7f866f}
+.sheet:not(#about) .no{color:var(--red)}
+@media(max-width:860px){.abt{grid-template-columns:1fr}.scope{width:380px;height:380px;right:-140px;margin-top:-190px;opacity:.35}}
+@media(max-width:700px){#about .nor{grid-template-columns:1fr}.coin{width:72px;height:72px}.btn{padding:12px 16px;font-size:14px}}
+@media (prefers-reduced-motion:reduce){.ring1,.ring2,.pulse,.nd,.ticker div,.dash,.xp .bar i{animation:none}}
+@media print{.scope,.ticker{display:none}.hero,#about,.haz{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
 </head>
 <body>
 <nav class="nav" aria-label="Sections"><div class="wrap"><b>NORAA</b><a href="#about">About NORAA</a><a href="#position">Position</a><a href="#pitch">Pitch</a><a href="#why">Why 80%</a><a href="#weak">Weaknesses</a><a href="#validate">Validation</a><a href="#fm">FM players</a><a href="#qa">Q&amp;A</a><a href="#never">Never say</a><button class="pr" type="button" onclick="window.print()">Print or save PDF</button></div></nav>
 
-<header class="hero"><div class="wrap">
+<div class="haz"></div>
+<header class="hero"><svg class="scope" viewBox="0 0 600 600" aria-hidden="true">
+<g fill="none" stroke="#ffb02e"><circle cx="300" cy="300" r="250" stroke-opacity=".35" stroke-width="2"/><circle cx="300" cy="300" r="170" stroke-opacity=".3"/><circle cx="300" cy="300" r="90" stroke-opacity=".5" stroke-width="2"/>
+<g class="ring1" stroke-opacity=".7" stroke-width="3" stroke-dasharray="2 14"><circle cx="300" cy="300" r="278"/></g>
+<g class="ring2" stroke-opacity=".5" stroke-width="10" stroke-dasharray="40 120"><circle cx="300" cy="300" r="215"/></g>
+<path d="M300 20V250M300 350V580M20 300H250M350 300H580" stroke-opacity=".8" stroke-width="2"/></g>
+<g class="pulse" fill="none" stroke="#ff4d2e" stroke-width="3"><circle cx="300" cy="300" r="26"/><path d="M300 262V282M300 318V338M262 300H282M318 300H338"/></g>
+<g font-family="Rajdhani,monospace" font-weight="700" font-size="15" letter-spacing="4" fill="#ffb02e"><text x="318" y="258">TARGET</text><text x="318" y="346" fill="#ecede1">80%</text></g>
+</svg><div class="wrap">
 <div class="co">NORAACORP MULTIMEDIA PRIVATE LIMITED<small>NORAA CORP &middot; KOLKATA, INDIA</small></div><div class="cname"></div>
 <div class="brand" id="live" aria-live="off">LIVE &middot; <span id="lt">--</span></div>
-<h1>We are targeting <em>80%</em>.<br>We are not claiming it.</h1>
+<h1>We are targeting <em>80%</em>.<span class="ln2">We are <u>not</u> claiming it.</span></h1>
 <p>NORAA is not another Battle Royale. It is a persistent multiplayer warfare ecosystem where players do not just take part in battles, they become part of an evolving war. This page is the script and Q&amp;A for explaining our 80% retention target to investors.</p>
 <span class="stamp">TARGET, NOT A RESULT</span>
-<div class="pills"><span class="pill">Game not yet launched</span><span class="pill">Nothing measured yet</span><span class="pill">Model source: 2026 NEW FM Sheet NORAA</span></div>
+<div class="hud"><div class="hb"><span>STATUS</span><b class="a">IN DEVELOPMENT</b></div><div class="hb"><span>MODE</span><b>PERSISTENT WAR</b></div><div class="hb"><span>TARGET</span><b class="a">80%</b></div><div class="hb"><span>CLAIM</span><b class="r">NONE</b></div></div><div class="pills"><span class="pill">Game not yet launched</span><span class="pill">Nothing measured yet</span><span class="pill">Model source: 2026 NEW FM Sheet NORAA</span></div>
+<div class="cta"><a class="btn p" href="#about">EXPLORE NORAA</a><a class="btn s" href="#fm">SEE THE NUMBERS</a></div>
 </div></header>
+<div class="ticker" aria-hidden="true"><div><b>&#9632;</b>PERSISTENT WARFARE ECOSYSTEM<b>&#9632;</b>FACTIONS &middot; TERRITORIES &middot; OPERATIONS<b>&#9632;</b>SERVER-AUTHORITATIVE<b>&#9632;</b>NORIUM ECONOMY (VISION)<b>&#9632;</b>TARGET 80% &middot; NOT A CLAIM<b>&#9632;</b>IN DEVELOPMENT<b>&#9632;</b>PERSISTENT WARFARE ECOSYSTEM<b>&#9632;</b>FACTIONS &middot; TERRITORIES &middot; OPERATIONS<b>&#9632;</b>SERVER-AUTHORITATIVE<b>&#9632;</b>NORIUM ECONOMY (VISION)<b>&#9632;</b>TARGET 80% &middot; NOT A CLAIM<b>&#9632;</b>IN DEVELOPMENT</div></div>
 
 <section class="sheet" id="about"><div class="wrap">
 <div class="no">01</div><h2>About NORAA</h2>
-<div class="exp"><b>NORAA</b> &ndash; New Online Realistic Action Adventure</div>
+<div class="abt"><div><div class="exp"><b>NORAA</b> &ndash; New Online Realistic Action Adventure</div>
 <p>NORAA is an ambitious multiplayer tactical warfare game developed under NORAACORP MULTIMEDIA PRIVATE LIMITED.</p>
 <div class="say">Not another Battle Royale. A war that keeps going.</div>
-<p>NORAA is not designed to be another Battle Royale game. It aims to build a <b>Persistent Multiplayer Warfare Ecosystem</b> where players do not just participate in battles; they become part of an evolving war.</p>
+<p>NORAA is not designed to be another Battle Royale game. It aims to build a <b>Persistent Multiplayer Warfare Ecosystem</b> where players do not just participate in battles; they become part of an evolving war.</p></div><div><svg class="loop" viewBox="-30 0 500 400" role="img" aria-label="Concept loop: battle, outcome, territory, faction standing, war evolves, then back to battle">
+<g class="dash"><circle cx="220" cy="200" r="172" fill="none" stroke="#6b7d3a" stroke-width="2" stroke-dasharray="3 10"/></g>
+<circle cx="220" cy="200" r="142" fill="none" stroke="#ffb02e" stroke-opacity=".45" stroke-width="2"/>
+<path d="M-7 -6L7 0L-7 6Z" fill="#ff4d2e" transform="translate(303.5 85.1) rotate(36.0)"/><path d="M-7 -6L7 0L-7 6Z" fill="#ff4d2e" transform="translate(355.1 243.9) rotate(108.0)"/><path d="M-7 -6L7 0L-7 6Z" fill="#ff4d2e" transform="translate(220.0 342.0) rotate(180.0)"/><path d="M-7 -6L7 0L-7 6Z" fill="#ff4d2e" transform="translate(84.9 243.9) rotate(252.0)"/><path d="M-7 -6L7 0L-7 6Z" fill="#ff4d2e" transform="translate(136.5 85.1) rotate(324.0)"/><rect x="166.0" y="41.0" width="108" height="34" stroke-width="2" fill="#12150f" stroke="#ffb02e"/><text x="220.0" y="63.0" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="#ecede1">BATTLE</text><rect x="301.1" y="139.1" width="108" height="34" stroke-width="2" fill="#12150f" stroke="#ffb02e"/><text x="355.1" y="161.1" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="#ecede1">OUTCOME</text><rect x="249.5" y="297.9" width="108" height="34" stroke-width="2" fill="#12150f" stroke="#ffb02e"/><text x="303.5" y="319.9" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="#ecede1">TERRITORY</text><rect x="82.5" y="297.9" width="108" height="34" stroke-width="2" fill="#12150f" stroke="#ffb02e"/><text x="136.5" y="319.9" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="#ecede1">FACTION</text><rect x="30.9" y="139.1" width="108" height="34" stroke-width="2" fill="#ffb02e" stroke="#ffb02e"/><text x="84.9" y="161.1" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="#0a0c09">WAR EVOLVES</text>
+<text x="220" y="194" text-anchor="middle" font-family="Black Ops One,Impact,sans-serif" font-size="22" fill="#ecede1">THE WAR</text>
+<text x="220" y="220" text-anchor="middle" font-family="Black Ops One,Impact,sans-serif" font-size="22" fill="#ffb02e">NEVER RESETS</text>
+<text x="220" y="242" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="600" font-size="11" letter-spacing="3" fill="#80886f">CONCEPT LOOP</text></svg></div></div>
 <div class="vs">
 <div class="a"><h3>Conventional shooter</h3>
 <div class="flow"><span>Match starts</span><i>&rarr;</i><span>Players fight</span><i>&rarr;</i><span>Everything resets</span></div>
@@ -140,20 +257,36 @@ details p{margin:0 0 14px}
 <div class="pl"><b>Military strategy</b><span>Operations, not just kills</span></div>
 <div class="pl"><b>Long-term participation</b><span>A war that continues after each session</span></div>
 </div>
-<h3 style="font-size:26px;margin:18px 0 4px">Technical foundation</h3>
+<div class="xp"><div class="row"><span>PROGRESSION &middot; CONCEPT</span><span>XP</span></div><div class="bar"><i></i></div><div class="st3"><span>BATTLE</span><span>XP</span><span>RANK</span><span>REWARD</span></div></div>
+<h3 class="sub">// Technical foundation</h3>
 <div class="tech">
-<div class="tc"><em>01</em><span>Client-server architecture</span></div>
-<div class="tc"><em>02</em><span>Server-authoritative gameplay</span></div>
-<div class="tc"><em>03</em><span>Multiplayer replication</span></div>
-<div class="tc"><em>04</em><span>Matchmaking</span></div>
-<div class="tc"><em>05</em><span>Dedicated server infrastructure</span></div>
-<div class="tc"><em>06</em><span>Anti-cheat systems</span></div>
-<div class="tc"><em>07</em><span>Backend APIs and databases</span></div>
+<div class="tc"><em>01</em><span>Client-server architecture<i>PLANNED DESIGN</i></span></div>
+<div class="tc"><em>02</em><span>Server-authoritative gameplay<i>PLANNED DESIGN</i></span></div>
+<div class="tc"><em>03</em><span>Multiplayer replication<i>PLANNED DESIGN</i></span></div>
+<div class="tc"><em>04</em><span>Matchmaking<i>PLANNED DESIGN</i></span></div>
+<div class="tc"><em>05</em><span>Dedicated server infrastructure<i>PLANNED DESIGN</i></span></div>
+<div class="tc"><em>06</em><span>Anti-cheat systems<i>PLANNED DESIGN</i></span></div>
+<div class="tc"><em>07</em><span>Backend APIs and databases<i>PLANNED DESIGN</i></span></div>
 </div>
-<div class="nor"><h3>Norium Economy</h3>
+<div class="mapbox"><svg viewBox="0 0 800 300" role="img" aria-label="Concept illustration of a persistent war map with three factions and contested territories">
+<defs><pattern id="gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1d2318" stroke-width="1"/></pattern></defs><rect width="800" height="300" fill="url(#gr)"/>
+<g stroke="#3a4230" stroke-width="1.5" fill="none" stroke-dasharray="5 5"><path d="M90 150L220 70L350 120L470 60L610 130L720 80M220 70L240 220L350 120M240 220L400 250L470 160L350 120M470 60L470 160L610 130M400 250L560 240L610 130M560 240L700 210L720 80M610 130L700 210"/></g>
+<g stroke-width="2.5" fill-opacity=".28">
+<polygon points="90,150 140,115 190,125 205,165 160,195 110,185" fill="#6b9a3a" stroke="#8fc24d"/>
+<polygon points="220,70 275,55 320,85 305,125 250,135 215,110" fill="#6b9a3a" stroke="#8fc24d"/>
+<polygon points="350,120 400,100 445,125 440,170 390,185 345,165" fill="#ffb02e" stroke="#ffb02e"/>
+<polygon points="470,60 520,40 565,65 560,105 510,120 465,100" fill="#ffb02e" stroke="#ffb02e"/>
+<polygon points="610,130 660,110 705,135 700,180 650,195 605,170" fill="#ff4d2e" stroke="#ff4d2e"/>
+<polygon points="240,220 290,205 335,225 325,262 270,275 230,255" fill="#ff4d2e" stroke="#ff4d2e"/>
+<polygon points="560,240 610,225 655,245 645,280 590,288 552,270" fill="none" stroke="#ecede1" stroke-dasharray="7 5"/>
+</g>
+<g fill="#ecede1"><circle class="nd" cx="150" cy="155" r="5"/><circle class="nd" cx="265" cy="95" r="5"/><circle class="nd" cx="395" cy="140" r="5"/><circle class="nd" cx="515" cy="80" r="5"/><circle class="nd" cx="655" cy="155" r="5"/><circle class="nd" cx="283" cy="240" r="5"/><circle class="nd" cx="600" cy="262" r="5"/></g>
+<g font-family="Rajdhani,monospace" font-weight="700" font-size="14" letter-spacing="3" fill="#aab096"><text x="92" y="215">FACTION A</text><text x="362" y="210">FACTION B</text><text x="640" y="228">FACTION C</text><text x="536" y="298" fill="#ecede1">CONTESTED</text></g></svg>
+<div class="cap">// CONCEPT ILLUSTRATION OF THE PERSISTENT WAR MAP. NOT GAMEPLAY FOOTAGE.</div></div>
+<div class="nor"><svg class="coin" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#c98a0b"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="url(#cg)"/><circle cx="50" cy="50" r="38" fill="none" stroke="#7a4f00" stroke-width="3" stroke-dasharray="4 3"/><path d="M34 68V32l32 36V32" fill="none" stroke="#5a3a00" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg><div><h3>Norium Economy</h3>
 <p style="color:#d6d9e3">The planned in-game digital economy, built around a currency called <b>Norium</b>.</p>
 <ul><li>In-game currency called Norium</li><li>XP and reward progression</li><li>Play-to-Earn vision</li><li>Digital economy</li><li>Potential reward-based engagement</li></ul>
-<p class="small" style="color:#aab2c9;margin:10px 0 0">The Norium economy is a design vision. Any real-money or reward feature would be subject to legal and regulatory review before launch.</p></div>
+<p class="small" style="color:#aab2c9;margin:10px 0 0">The Norium economy is a design vision. Any real-money or reward feature would be subject to legal and regulatory review before launch.</p></div></div>
 <span class="stat">IN DEVELOPMENT</span><span class="stat">NOT YET LAUNCHED</span><span class="stat">FEATURES = DESIGN VISION</span>
 <p class="small mute" style="margin-top:8px">Everything on this page describes the planned design of the game. None of it is a released feature or a measured result.</p>
 </div></section>
@@ -305,5 +438,3 @@ class="r">68,16,22,258</td><td class="r">54,52,97,807</td><td class="r">11,05,93
 </script>
 </body>
 </html>
-
-
